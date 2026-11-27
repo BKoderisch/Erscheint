@@ -5,20 +5,19 @@
     "herr-offne-du-mir-die-augen",
     "alles-tanzt",
     "die-liebe-des-retters",
-    "dir-gehort-mein-lob",
     "auge-im-sturm",
-    "jesus-beruhre-mich",
-    "alles-fuhrt-zum-lobpreis-fur-das-lamm",
-    "keiner-ist-wie-du",
     "heilig",
+    "wurdig-und-herrlich-ist-das-lamm",
     "dir-gebuhrt-die-ehre",
     "du-hast-erbarmen",
     "still",
     "du-bist-der-hochste",
-    "jesus-du-allein-bist-genug",
+    "ruft-zu-dem-herrn",
+    "fur-den-konig",
     "ich-tauche-ein",
     "ich-lasse-mich-fallen",
-    "fur-den-konig"
+    "keiner-ist-wie-du",
+    "strome-lebendigen-wassers"
   ],
   "items": [
     {
@@ -35,27 +34,15 @@
     },
     {
       "type": "song",
-      "id": "dir-gehort-mein-lob"
-    },
-    {
-      "type": "song",
       "id": "auge-im-sturm"
     },
     {
       "type": "song",
-      "id": "jesus-beruhre-mich"
-    },
-    {
-      "type": "song",
-      "id": "alles-fuhrt-zum-lobpreis-fur-das-lamm"
-    },
-    {
-      "type": "song",
-      "id": "keiner-ist-wie-du"
-    },
-    {
-      "type": "song",
       "id": "heilig"
+    },
+    {
+      "type": "song",
+      "id": "wurdig-und-herrlich-ist-das-lamm"
     },
     {
       "type": "song",
@@ -76,7 +63,11 @@
     },
     {
       "type": "song",
-      "id": "jesus-du-allein-bist-genug"
+      "id": "ruft-zu-dem-herrn"
+    },
+    {
+      "type": "song",
+      "id": "fur-den-konig"
     },
     {
       "type": "song",
@@ -88,7 +79,11 @@
     },
     {
       "type": "song",
-      "id": "fur-den-konig"
+      "id": "keiner-ist-wie-du"
+    },
+    {
+      "type": "song",
+      "id": "strome-lebendigen-wassers"
     }
   ]
 }
