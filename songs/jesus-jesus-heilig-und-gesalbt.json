@@ -1,0 +1,47 @@
+{
+  "id": "jesus-jesus-heilig-und-gesalbt",
+  "title": "Jesus Jesus heilig und gesalbt",
+  "subtitle": "",
+  "artist": "John Barnett",
+  "key": "E",
+  "capo": 0,
+  "tempo": 75,
+  "playKey": "E",
+  "labels": [
+    "Anbetung"
+  ],
+  "rawText": "{c: VERS 1}\n[E]Je - [G#m7]- [A]sus [E]Je - [B]- [A]sus\n[E]Heilig [B]und ge - [A]salbt bist [F#m7]Du\n[E]Je - [B]- [E]sus [Esus] [E]\n\n{c: VERS 2}\n[E]Je - [G#m7]- [A]sus [E]Je - [B]- [A]sus\n[E]Aufer - [B]standen [A]und er - [F#m7]höht\n[E]Je - [B]- [E]sus\n\n{c: CHORUS}\nDein Name ist [A]süß wie Honig [E]Herr\nErfrischend wie [A]Wasser ist Dein [E]Geist\nDein Wort ist ein [A]Licht auf meinem [C#m7]Weg\nJesus ich [A]lieb’ Dich ich lieb [B]Dich\n\n{c: SCHLUSS}\n[E]Je - [G#m7]- [A2]sus [F#m7] [E]Je - [B]- [A]sus [B] [E]",
+  "sections": [
+    {
+      "label": "VERS 1",
+      "lines": [
+        "[E]Je - [G#m7]- [A]sus [E]Je - [B]- [A]sus",
+        "[E]Heilig [B]und ge - [A]salbt bist [F#m7]Du",
+        "[E]Je - [B]- [E]sus [Esus] [E]"
+      ]
+    },
+    {
+      "label": "VERS 2",
+      "lines": [
+        "[E]Je - [G#m7]- [A]sus [E]Je - [B]- [A]sus",
+        "[E]Aufer - [B]standen [A]und er - [F#m7]höht",
+        "[E]Je - [B]- [E]sus"
+      ]
+    },
+    {
+      "label": "CHORUS",
+      "lines": [
+        "Dein Name ist [A]süß wie Honig [E]Herr",
+        "Erfrischend wie [A]Wasser ist Dein [E]Geist",
+        "Dein Wort ist ein [A]Licht auf meinem [C#m7]Weg",
+        "Jesus ich [A]lieb’ Dich ich lieb [B]Dich"
+      ]
+    },
+    {
+      "label": "SCHLUSS",
+      "lines": [
+        "[E]Je - [G#m7]- [A2]sus [F#m7] [E]Je - [B]- [A]sus [B] [E]"
+      ]
+    }
+  ]
+}

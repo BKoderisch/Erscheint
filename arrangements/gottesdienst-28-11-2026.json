@@ -1,0 +1,55 @@
+{
+  "id": "gottesdienst-28-11-2026",
+  "name": "Gottesdienst 28.11.2026",
+  "songIds": [
+    "ewig-treuer-gott",
+    "ruft-zu-dem-herrn",
+    "du-bist-der-hochste",
+    "wunderbarer-hirt",
+    "jesus-jesus-heilig-und-gesalbt",
+    "ich-will-dich-anbeten",
+    "gro-und-herrlich",
+    "halleluja-halleluja-denn-der-herr-unser-gott-er-regiert",
+    "schopfer-aller-himmel"
+  ],
+  "items": [
+    {
+      "type": "song",
+      "id": "ewig-treuer-gott",
+      "playKey": "A"
+    },
+    {
+      "type": "song",
+      "id": "ruft-zu-dem-herrn"
+    },
+    {
+      "type": "song",
+      "id": "du-bist-der-hochste",
+      "playKey": "D"
+    },
+    {
+      "type": "song",
+      "id": "wunderbarer-hirt"
+    },
+    {
+      "type": "song",
+      "id": "jesus-jesus-heilig-und-gesalbt"
+    },
+    {
+      "type": "song",
+      "id": "ich-will-dich-anbeten"
+    },
+    {
+      "type": "song",
+      "id": "gro-und-herrlich"
+    },
+    {
+      "type": "song",
+      "id": "halleluja-halleluja-denn-der-herr-unser-gott-er-regiert"
+    },
+    {
+      "type": "song",
+      "id": "schopfer-aller-himmel"
+    }
+  ]
+}

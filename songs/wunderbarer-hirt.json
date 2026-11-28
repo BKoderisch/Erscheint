@@ -1,0 +1,58 @@
+{
+  "id": "wunderbarer-hirt",
+  "title": "Wunderbarer Hirt",
+  "subtitle": "",
+  "artist": "Lothar Kosse",
+  "key": "G",
+  "capo": 0,
+  "tempo": null,
+  "playKey": "G",
+  "labels": [
+    "Anbetung",
+    "Hingabe"
+  ],
+  "rawText": "{c: VERS 1}\nDu bist ein wun - [G]der - [D/F#]ba - [Em]rer [D]Hirt [C]\nDer mich zu fri - [G]schem [D/F#]Was - [Em]ser [D]führt [C]\nDu hast so [Am]reich ge - [D]deckt des Königs [G/B]Tisch [C]für mich [Am]\nFür [D]mich\n\n{c: VERS 2}\nDu bist mein Ste - [G]cken [D/F#]und [Em]mein [D]Stab [C]\nUnd wandre [G]ich [D/F#]im fins - [Em]tren [D]Tal [C]\nFürcht ich kein [Am]Unheil [D]mehr denn du [G/B]bist hier [C]bei mir [Am]\nBei [D]mir\n\n{c: CHORUS}\nIch [C/E]komm, ich komm [D/F#]an dei - [G]nen [D/F#]Tisch [Em]\n[D]Ich [C]komm, ich komm [D]und ich bin [G]ge - [D/F#]wiss [Em]\n[D]Du [C]bist [D]mein [C]wunder - [D]barer | [G]Hirt [D/F#] [Em] [D] | [C]\n\n{c: TURNAROUND}\n| [G] [D/F#] [Em] [D] | [C]\n\n{c: VERS 3}\nDu hast mein Haupt ge - [G]salbt [D/F#]mit [Em]Öl [D] [C]\nDen Becher [G]bis zum [D/F#]Rand [Em]ge - [D]füllt [C]\nAn [Am]deiner [D]Hand wird meine [G/B]Seele [C]still [Am]\nSie wird [D]still",
+  "sections": [
+    {
+      "label": "VERS 1",
+      "lines": [
+        "Du bist ein wun - [G]der - [D/F#]ba - [Em]rer [D]Hirt [C]",
+        "Der mich zu fri - [G]schem [D/F#]Was - [Em]ser [D]führt [C]",
+        "Du hast so [Am]reich ge - [D]deckt des Königs [G/B]Tisch [C]für mich [Am]",
+        "Für [D]mich"
+      ]
+    },
+    {
+      "label": "VERS 2",
+      "lines": [
+        "Du bist mein Ste - [G]cken [D/F#]und [Em]mein [D]Stab [C]",
+        "Und wandre [G]ich [D/F#]im fins - [Em]tren [D]Tal [C]",
+        "Fürcht ich kein [Am]Unheil [D]mehr denn du [G/B]bist hier [C]bei mir [Am]",
+        "Bei [D]mir"
+      ]
+    },
+    {
+      "label": "CHORUS",
+      "lines": [
+        "Ich [C/E]komm, ich komm [D/F#]an dei - [G]nen [D/F#]Tisch [Em]",
+        "[D]Ich [C]komm, ich komm [D]und ich bin [G]ge - [D/F#]wiss [Em]",
+        "[D]Du [C]bist [D]mein [C]wunder - [D]barer | [G]Hirt [D/F#] [Em] [D] | [C]"
+      ]
+    },
+    {
+      "label": "TURNAROUND",
+      "lines": [
+        "| [G] [D/F#] [Em] [D] | [C]"
+      ]
+    },
+    {
+      "label": "VERS 3",
+      "lines": [
+        "Du hast mein Haupt ge - [G]salbt [D/F#]mit [Em]Öl [D] [C]",
+        "Den Becher [G]bis zum [D/F#]Rand [Em]ge - [D]füllt [C]",
+        "An [Am]deiner [D]Hand wird meine [G/B]Seele [C]still [Am]",
+        "Sie wird [D]still"
+      ]
+    }
+  ]
+}

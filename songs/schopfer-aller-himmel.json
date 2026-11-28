@@ -1,0 +1,43 @@
+{
+  "id": "schopfer-aller-himmel",
+  "title": "Schöpfer aller Himmel",
+  "subtitle": "",
+  "artist": "Jennifer Randolph",
+  "key": "Am",
+  "capo": 0,
+  "tempo": null,
+  "playKey": "Am",
+  "labels": [
+    "Anbetung"
+  ],
+  "rawText": "{c: VERS 1}\n[Am]Schöpfer aller [Em]Himmel [Am]der die Welt ge - [Em]macht\nDein [F]größtes Werk hast [Dm]du in mir voll - [Esus]bracht [E]\n[Am]Engel wollen [Em]singen von [Am]dem was du mir [Em]gabst\n[F]Liebe die nie - [Dm]mals ein Ende [Esus]hat [E]\n\n{c: CHORUS}\nIn [Am]dir o [F]Herr er - [G]füllt sich mein Ge - [C]bet\nDie [F]Worte die mein Herz [Esus]nur sagen [E]kann [Am]\n[Am]Dir o [F]Herr ge - [G]hört mein schönstes [C]Lied\nVoll [F]Ehrfurcht steh' ich [Esus]hier und [E]bet' dich [Am]an\n\n{c: VERS 2}\n[Am]Schöpfer aller [Em]Himmel [Am]der die Welt ge - [Em]macht\nDein [F]Angesicht er - [Dm]hellt die tiefste [Esus]Nacht [E]\nSeit - [Am]dem ich dich ge - [Em]funden [Am]liebe ich dich [Em]Herr\nNach [F]dir allein ver - [Dm]langt mein Herz so [Esus]sehr [E]",
+  "sections": [
+    {
+      "label": "VERS 1",
+      "lines": [
+        "[Am]Schöpfer aller [Em]Himmel [Am]der die Welt ge - [Em]macht",
+        "Dein [F]größtes Werk hast [Dm]du in mir voll - [Esus]bracht [E]",
+        "[Am]Engel wollen [Em]singen von [Am]dem was du mir [Em]gabst",
+        "[F]Liebe die nie - [Dm]mals ein Ende [Esus]hat [E]"
+      ]
+    },
+    {
+      "label": "CHORUS",
+      "lines": [
+        "In [Am]dir o [F]Herr er - [G]füllt sich mein Ge - [C]bet",
+        "Die [F]Worte die mein Herz [Esus]nur sagen [E]kann [Am]",
+        "[Am]Dir o [F]Herr ge - [G]hört mein schönstes [C]Lied",
+        "Voll [F]Ehrfurcht steh' ich [Esus]hier und [E]bet' dich [Am]an"
+      ]
+    },
+    {
+      "label": "VERS 2",
+      "lines": [
+        "[Am]Schöpfer aller [Em]Himmel [Am]der die Welt ge - [Em]macht",
+        "Dein [F]Angesicht er - [Dm]hellt die tiefste [Esus]Nacht [E]",
+        "Seit - [Am]dem ich dich ge - [Em]funden [Am]liebe ich dich [Em]Herr",
+        "Nach [F]dir allein ver - [Dm]langt mein Herz so [Esus]sehr [E]"
+      ]
+    }
+  ]
+}
