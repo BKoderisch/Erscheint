@@ -1,0 +1,49 @@
+{
+  "id": "so-gro-ist-der-herr",
+  "title": "So groß ist der Herr",
+  "subtitle": "",
+  "artist": "Arne Kopfermann | Chris Tomlin | Ed Cash | Jesse Reeves",
+  "key": "C",
+  "capo": 0,
+  "tempo": null,
+  "playKey": "C",
+  "labels": [
+    "Lobpreis"
+  ],
+  "rawText": "{c: VERS 1}\nEin [C]König voller Pracht voll [Am7]Weisheit und voll Macht\nDie Schöpfung betet [F2]an die Schöpfung betet an\nEr [C]kleidet sich in Licht das [Am7]Dunkel hält ihn nicht\nUnd flieht sobald er [F2]spricht und flieht sobald er spricht\n\n{c: CHORUS}\nSo [C]groß ist der Herr singt mit mir\nSo [Am7]groß ist der Herr ihn preisen wir\nSo [Fmaj7]groß So [G]groß ist der [C2]Herr\n\n{c: VERS 2}\nVon [C]Anbeginn der Zeit bis [Am7]in die Ewigkeit\nBleibt er derselbe [F2]Gott bleibt er derselbe Gott\nAls [C]Vater Sohn und Geist den [Am7]alle Schöpfung preist\nAls Löwe und als [F2]Lamm als Löwe und als Lamm\n\n{c: BRIDGE}\nSein [C]Name sei erhöht Denn [Am7]er verdient das Lob\nWir [Fmaj7]singen laut So [G]groß ist der [C]Herr",
+  "sections": [
+    {
+      "label": "VERS 1",
+      "lines": [
+        "Ein [C]König voller Pracht voll [Am7]Weisheit und voll Macht",
+        "Die Schöpfung betet [F2]an die Schöpfung betet an",
+        "Er [C]kleidet sich in Licht das [Am7]Dunkel hält ihn nicht",
+        "Und flieht sobald er [F2]spricht und flieht sobald er spricht"
+      ]
+    },
+    {
+      "label": "CHORUS",
+      "lines": [
+        "So [C]groß ist der Herr singt mit mir",
+        "So [Am7]groß ist der Herr ihn preisen wir",
+        "So [Fmaj7]groß So [G]groß ist der [C2]Herr"
+      ]
+    },
+    {
+      "label": "VERS 2",
+      "lines": [
+        "Von [C]Anbeginn der Zeit bis [Am7]in die Ewigkeit",
+        "Bleibt er derselbe [F2]Gott bleibt er derselbe Gott",
+        "Als [C]Vater Sohn und Geist den [Am7]alle Schöpfung preist",
+        "Als Löwe und als [F2]Lamm als Löwe und als Lamm"
+      ]
+    },
+    {
+      "label": "BRIDGE",
+      "lines": [
+        "Sein [C]Name sei erhöht Denn [Am7]er verdient das Lob",
+        "Wir [Fmaj7]singen laut So [G]groß ist der [C]Herr"
+      ]
+    }
+  ]
+}
